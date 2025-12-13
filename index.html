@@ -4017,18 +4017,20 @@
       const calculatorsFooter = document.getElementById('calculators-footer-section');
       
       if (state.isLoggedIn) {
+        // User is logged in - hide calculators from nav, show in footer
         authBtns.style.display = 'none';
         userMenu.style.display = 'flex';
-        if (calculatorsNav) calculatorsNav.style.display = 'none';
+        if (calculatorsNav) calculatorsNav.style.display = 'none'; // HIDDEN when logged in
         if (calculatorsFooter) calculatorsFooter.style.display = 'block';
         if (document.getElementById('user-name')) {
           document.getElementById('user-name').textContent = state.currentUser.name;
         }
         updateDashboard();
       } else {
+        // User is NOT logged in - show calculators in nav, hide in footer
         authBtns.style.display = 'flex';
         userMenu.style.display = 'none';
-        if (calculatorsNav) calculatorsNav.style.display = 'none';
+        if (calculatorsNav) calculatorsNav.style.display = 'block'; // SHOWN when logged out
         if (calculatorsFooter) calculatorsFooter.style.display = 'none';
       }
     }
