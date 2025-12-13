@@ -4019,7 +4019,7 @@
       if (state.isLoggedIn) {
         authBtns.style.display = 'none';
         userMenu.style.display = 'flex';
-        if (calculatorsNav) calculatorsNav.style.display = 'block';
+        if (calculatorsNav) calculatorsNav.style.display = 'none';
         if (calculatorsFooter) calculatorsFooter.style.display = 'block';
         if (document.getElementById('user-name')) {
           document.getElementById('user-name').textContent = state.currentUser.name;
